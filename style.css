@@ -1,0 +1,150 @@
+
+
+body{
+    
+    background-color:palevioletred;
+}
+
+
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#222;
+    padding:15px 50px;
+    position:sticky;
+    
+    color:whitesmoke;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+.navbar ul li a{
+    color:white;
+    
+    
+}
+
+/* Home Section */
+
+.home{
+    min-height:50vh;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:50px;
+}
+
+.home-text{
+    width:50%;
+    
+}
+
+
+
+.home-text h3{
+    color:#444;
+    margin-bottom:15px;
+}
+
+.home-text p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+.home-image img{
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+/* About Section */
+
+.about{
+    padding:80px;
+    text-align:center;
+    background:paleturquoise;
+    color:black;
+}
+
+.about h2{
+    color:black;
+    margin-bottom:20px;
+    font-size:40px;
+}
+
+.about p{
+    max-width:800px;
+    
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* Contact Section */
+
+
+.contact h2{
+    text-align:center;
+    
+    margin-bottom:30px;
+    font-size:40px;
+}
+
+form{
+    width:300px;
+    margin:auto;
+    
+    padding:20px;
+    border-radius:10px;
+    border:2px solid black;
+    color: #222;
+
+}
+
+form div{
+    margin-bottom:15px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:10px;
+    border:1px solid gray;
+    border-radius:5px;
+}
+
+button{
+    width:50%;
+    padding:10px;
+    background:black;
+    color:white;
+    border:black;
+    font-size:25px;
+    
+
+}
+span{
+    padding:5px;
+    font-size: 40px;
+    
+}
+.images img{
+    
+  width: 50px;
+  height: 50px;
+}
+html{
+    scroll-behavior: smooth;
+}
